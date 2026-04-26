@@ -1,0 +1,171 @@
+body {
+    background: #0f0f0f;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #000;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+header a {
+    color: #fff;
+    background-color: #3d5c56;
+    transition: background 0.3s ease;
+    border-radius: 14px;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+    padding: 8px 20px;
+}
+header a:hover {
+    background-color: #4d7ec7;
+}
+
+#songs-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px;
+}
+.song-card {
+    width: 220px;
+    background: #181818;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+.cover {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.likes {
+    color: #ff2f2f;
+    font-size: 14px;
+    margin: 6px 0;
+}
+.plays {
+    color: #00ffcc;
+    font-size: 14px;
+    margin: 4px 0;
+}
+.delete-btn {
+    width: 100%;
+    padding: 8px;
+    background: #c90e0e;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s ease;
+}
+.delete-btn:hover {
+    background: #cc0000;
+}
+header button {
+    padding: 8px 20px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+header button:hover {
+    background: #555;
+}
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+.modal-box {
+    background: #181818;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 24px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.7); 
+}
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+.modal-header h2 {
+    color: #00ffcc;
+    margin: 0;
+}
+.modal-header button {
+    background: none;
+    border: 1px solid #555;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.modal-header button:hover {
+    background: #333;
+}
+.message-card {
+    background: #222;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border-left: 3px solid #00ffcc;
+    
+}
+.message-header {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+.msg-name {
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+.msg-email {
+    color: #aaa;
+    font-size: 13px;
+}
+.msg-date {
+    color: #ccc;
+    font-size: 12px;
+    margin-left: auto;
+}
+.msg-body {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+.no-message {
+    color: #555;
+    font-size: 14px;
+}

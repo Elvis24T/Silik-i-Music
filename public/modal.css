@@ -1,0 +1,86 @@
+.nav-logo {
+    height: 80px;
+    width: auto;
+    cursor: pointer;
+}
+
+.logo-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba( 0, 0, 0, 0.65);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+.logo-modal-overlay.active {
+    display: flex;
+}
+.logo-modal-box {
+    background: #1a1a2e;
+    border: 1px solid rgba(99,179,237,0.25);
+    padding: 48px 40px 40px;
+    border-radius: 16px;
+    max-width: 360px;
+    text-align: center;
+    position: relative;
+    width: 90%;
+    box-shadow: 0 0 40px rgba(66,153,222,0.2), 0 20px 60px rgba( 0, 0, 0, 0.6);
+    animation: modalPop 0.25s ease;
+}
+@keyframes modalPop {
+    from {opacity: 0; transform: scale(0.88); }
+    to {opacity: 1; transform: scale(1); }
+}
+.logo-modal-close {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    background: #01130f;
+    color: #a0aec0;
+    font-size: 1.6rem;
+    line-height: 1;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transform: 0.3s ease;
+}
+.logo-modal-close:hover {
+    color: #fff;
+}
+.logo-modal-img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 12px rgba(99, 179, 237, 0.5));
+    border-radius: 10px;
+}
+.logo-modal-name {
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    margin: 0 0 10px;
+    text-transform: uppercase;
+}
+.logo-modal-tagline {
+    color: #63b3ed;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 6px;
+}
+.logo-modal-sub {
+    color: #718096;
+    font-size: 0.85rem;
+    margin: 0;
+}
+.logo-modal-sub-1 {
+    color: #718096;
+    font-size: 0.85rem;
+    margin: 0;
+    margin-top: 5px;
+}  

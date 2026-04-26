@@ -1,0 +1,51 @@
+body {
+    background: #0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Times New Roman', serif;
+    color: white;
+}
+.login-container {
+    background: #181818;
+    padding: 40px;
+    border-radius: 12px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+h2 {
+    text-align: center;
+    margin: o;
+}
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #222;
+    color: white;
+    font-size: 14px;   
+}
+button {
+    padding: 12px;
+    background: #00ffcc;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+button:hover {
+    background: white;
+}
+#error-msg {
+    color: #ff3939;
+    font-size: 13px;
+    text-align: center;
+    margin: 0;
+}

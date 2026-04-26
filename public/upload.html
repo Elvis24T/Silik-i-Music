@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SILIK-I- MUSIC</title>
+    <link rel="stylesheet" href="upload.css">
+</head>
+<body>
+    <div class="up-con">
+    <h2>Upload Songs</h2>
+    
+    <form action="/api/upload" method="POST" enctype="multipart/form-data">
+        <input type="text" name="title" placeholder="Song Title" required class="field">
+        <label>Audio File:</label>
+        <input type="file" name="audio" title="audio" class="field">
+        <label>Cover Image:</label>
+        <input type="file" name="cover" title="cover" class="field">
+        <button type="submit">Upload</button>
+        <button type="button" onclick="window.location.href= `admin.html`">BACK</button>
+        
+    </form>
+    </div>
+    <script src="upload.js"></script>
+</body>
+</html>

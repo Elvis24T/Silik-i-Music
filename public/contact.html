@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page_Silik-i- Music</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div class="contact-container">
+        <h2>Contact Us...</h2>
+
+        <form id="ContactForm">
+            <input type="text" name="name" placeholder="Enter Username" minlength="2">
+            <input type="email" name="email" placeholder="Enter Email">
+            <textarea name="message" required minlength="5" placeholder="Text Message..."></textarea>
+            <button type="submit">Send Message</button>
+            <br><br>
+            <button type="button" onclick="window.location.href= `home.html`">BACK</button>
+        </form>
+        <p id="status"></p>
+    </div>
+    <script src="contact.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Pannel</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="modal.css">
+</head>
+<body>
+    <header>
+        <img src="images/Silik-i-logo.png" alt="Silik-i-Music" id="navLogo" class="nav-logo" >
+        <h1>Admin Pannel</h1>
+        <a href="home.html">HOME PAGE</a>
+        <a href="upload.html">Upload Songs</a>
+        <button onclick="openMessages()">Messages</button>
+        <button onclick="logout()">Logout</button>
+
+    </header>
+    <div id="songs-container"></div>
+        
+    </section>
+<!-- image modal-->
+ <div id="messages-modal" class="modal-overlay" style="display: none;">
+    <div class="modal-box">
+        <div class="modal-header">
+            <h2>Messages</h2>
+            <button onclick="closeMessages()">X</button>
+        </div>
+            <div id="messages-container"></div>
+        </div>
+    </div>
+ </div>
+
+    <div id="logoModal" class="logo-modal-overlay">
+        <div class="logo-modal-box">
+            <button class="logo-modal-close" id="closeLogoModal">&times;</button>
+            <div class="logo-modal-content">
+                <img src="images/Silik-i-logo.png" alt="Silik-i-Music Logo" class="logo-modal-img">
+                <h1 class="logo-modal-name">SILIK-I- MUSIC</h1>
+                <p class="logo-modal-tagline">Music That Hits Different</p>
+                <p class="logo-modal-sub">Feel it. Live it. Share it.</p>
+                
+                <p class="logo-modal-sub-1">So Listen. Download. Repeat!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+    <script src="modal.js"></script>
+</body>
+</html>
